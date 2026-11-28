@@ -31,3 +31,8 @@ https://www.youtube.com/watch?v=am0vsDz02WQ
 
 https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/pleiades-neo/?utm_term=&utm_campaign=002423+-+G-ADS+-+VKS+-+PerfMax+-+Push+-+PNEO+-+NonBrand+-+US+-+EU&utm_source=adwords&utm_medium=ppc&hsa_acc=6084062488&hsa_cam=22407982541&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22407987032&gbraid=0AAAAABLeC4p4jpJ18uv9fbPyXEdAxmFnt&gclid=Cj0KCQjwgpzIBhCOARIsABZm7vF4WcW2mByY-YyGIvYmGgBuwPyyB8rW1dFffsh40_ZRvWyQPII64K0aAnETEALw_wcB
 
+## Prime research proposal
+
+*Architectural Designs for Omni-Intelligence* by Ali Najib develops the OAGSI direction outlined above. It proposes an observation loop that learns how to represent what it sees and where to look next. The proposal describes CrossDL, WalkerDRL, and the DL-StarSystem, then lays out a simulation-first development plan and longer-term mathematical research.
+
+[Read the complete 32-page proposal (PDF)](research/FINAL_PROPOSAL__PRIME_FILE_%20%2836%29.pdf) · [Source repository](https://github.com/Ali-Al-Habsyi/CREATION-CONSTRUCTION-CYCLE-2-PRIME)
